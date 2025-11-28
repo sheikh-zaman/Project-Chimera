@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Chimera - Nature's Light, Reimagined</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p class="mb-0 text-center">Illuminate your space with living light.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo-container">
+                        <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Double Helix -->
+                            <path class="helix helix-1" d="M 20 20 Q 30 40, 40 20 T 60 20 T 80 20" fill="none" stroke="#00E5FF" stroke-width="2"/>
+                            <path class="helix helix-2" d="M 20 80 Q 30 60, 40 80 T 60 80 T 80 80" fill="none" stroke="#D500F9" stroke-width="2"/>
+                            <!-- Glowing Leaf -->
+                            <path class="leaf" d="M 50 10 Q 30 30, 50 50 Q 70 30, 50 10" fill="#64DD17" opacity="0.8"/>
+                        </svg>
+                        <span class="logo-text">Project Chimera</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#configurator">Design</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#simulator">Simulator</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Nature's Light, Reimagined</h1>
+                    <p class="hero-subtitle">Transform your space with custom bio-luminescent organisms that bring living light to your interior design and landscaping.</p>
+                    <button class="btn btn-glow" onclick="document.getElementById('configurator').scrollIntoView({behavior: 'smooth'})">
+                        Design Your Glow
+                    </button>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="glowing-plant" id="glowingPlant">
+                            <div class="plant-stem"></div>
+                            <div class="plant-leaf leaf-1"></div>
+                            <div class="plant-leaf leaf-2"></div>
+                            <div class="plant-leaf leaf-3"></div>
+                            <div class="plant-leaf leaf-4"></div>
+                            <div class="glow-effect"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Why Choose Project Chimera</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#00E5FF" stroke-width="3"/>
+                                <path d="M 30 50 L 45 65 L 70 35" stroke="#64DD17" stroke-width="4" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Custom Color & Pattern</h3>
+                        <p>Design your perfect glow with customizable colors and patterns. Choose from our palette or create your own unique bioluminescent signature.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="20" y="30" width="60" height="40" rx="5" fill="none" stroke="#D500F9" stroke-width="3"/>
+                                <circle cx="50" cy="50" r="15" fill="#64DD17" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <h3>Low-Maintenance Care</h3>
+                        <p>Our bio-engineered organisms require minimal care. Just water and occasional nutrients - nature does the rest, beautifully.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M 50 20 L 50 80 M 20 50 L 80 50" stroke="#00E5FF" stroke-width="3"/>
+                                <circle cx="50" cy="50" r="30" fill="none" stroke="#64DD17" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Sustainable Lighting</h3>
+                        <p>Eco-friendly illumination that reduces energy consumption while creating stunning ambient lighting for any space.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Your Glow Configurator -->
+    <section id="configurator" class="configurator">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Design Your Glow</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="config-panel">
+                        <h3 class="mb-4">Customize Your Organism</h3>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label">Organism Type</label>
+                            <select class="form-control" id="organismType">
+                                <option value="leaf">Glowing Leaf</option>
+                                <option value="vine">Luminous Vine</option>
+                                <option value="flower">Bioluminescent Flower</option>
+                                <option value="moss">Glowing Moss</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label">Primary Glow Color</label>
+                            <input type="color" class="form-control form-control-color" id="primaryColor" value="#64DD17">
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label">Secondary Accent Color</label>
+                            <input type="color" class="form-control form-control-color" id="accentColor" value="#00E5FF">
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label">Glow Pattern</label>
+                            <select class="form-control" id="glowPattern">
+                                <option value="uniform">Uniform Glow</option>
+                                <option value="pulsing">Pulsing Rhythm</option>
+                                <option value="wave">Wave Pattern</option>
+                                <option value="spots">Spot Pattern</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label">Size</label>
+                            <input type="range" class="form-range" id="sizeSlider" min="1" max="5" value="3">
+                            <div class="d-flex justify-content-between">
+                                <small>Small</small>
+                                <small>Large</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="preview-panel">
+                        <h3 class="mb-4">Preview</h3>
+                        <div class="organism-preview" id="organismPreview">
+                            <div class="preview-organism" id="previewOrganism">
+                                <!-- Preview will be generated by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Light Intensity Simulator -->
+    <section id="simulator" class="simulator">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Light Intensity Simulator</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="simulator-panel">
+                        <div class="form-group mb-4">
+                            <label class="form-label">Light Intensity</label>
+                            <input type="range" class="form-range" id="intensitySlider" min="0" max="100" value="50">
+                            <div class="d-flex justify-content-between">
+                                <small>Dim (0%)</small>
+                                <small id="intensityValue">Medium (50%)</small>
+                                <small>Bright (100%)</small>
+                            </div>
+                        </div>
+
+                        <div class="form-group mb-4">
+                            <label class="form-label">Time of Day</label>
+                            <select class="form-control" id="timeOfDay">
+                                <option value="dawn">Dawn</option>
+                                <option value="day">Day</option>
+                                <option value="dusk">Dusk</option>
+                                <option value="night" selected>Night</option>
+                            </select>
+                        </div>
+
+                        <div class="simulation-room" id="simulationRoom">
+                            <div class="room-content">
+                                <div class="simulated-plant" id="simulatedPlant">
+                                    <div class="sim-stem"></div>
+                                    <div class="sim-leaf sim-leaf-1"></div>
+                                    <div class="sim-leaf sim-leaf-2"></div>
+                                    <div class="sim-leaf sim-leaf-3"></div>
+                                </div>
+                                <div class="room-glow" id="roomGlow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Bar -->
+    <footer class="footer">
+        <div class="container">
+            <p class="mb-0 text-center">© 2025 Project Chimera. Developed by <a href="https://rivertheme.com/" class="footer-link" target="_blank" rel="noopener noreferrer">RiverTheme</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

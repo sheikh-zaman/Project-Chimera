@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Glowing Leaf -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <radialGradient id="leafGradient" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#64DD17;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5016;stop-opacity:0.8" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Main Leaf Shape -->
+  <path d="M 50 10 Q 30 30, 50 50 Q 70 30, 50 10" 
+        fill="url(#leafGradient)" 
+        filter="url(#glow)"
+        opacity="0.9"/>
+  
+  <!-- Veins -->
+  <path d="M 50 10 L 50 50" 
+        stroke="#64DD17" 
+        stroke-width="1" 
+        opacity="0.6"
+        filter="url(#glow)"/>
+  <path d="M 50 20 Q 40 25, 45 35" 
+        stroke="#64DD17" 
+        stroke-width="0.8" 
+        fill="none"
+        opacity="0.5"
+        filter="url(#glow)"/>
+  <path d="M 50 20 Q 60 25, 55 35" 
+        stroke="#64DD17" 
+        stroke-width="0.8" 
+        fill="none"
+        opacity="0.5"
+        filter="url(#glow)"/>
+  
+  <!-- Glow Effect -->
+  <circle cx="50" cy="30" r="25" 
+          fill="#64DD17" 
+          opacity="0.2" 
+          filter="url(#glow)"/>
+</svg>
+
